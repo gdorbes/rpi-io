@@ -1,5 +1,8 @@
 # Changelog
 
+## [3.3.1] - 2026-12-11
+### Changed
+- Fix in bipolar stepper extension: Added 5ms delay after direction setting in `rotate` method.
 
 ## [3.3.0] - 2026-11-06
 ### Changed

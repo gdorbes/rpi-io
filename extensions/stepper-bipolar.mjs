@@ -98,6 +98,7 @@ export class StepperBipolar {
 
         // Set direction
         this.ioDir.write(direction === "forward" ? 1 : 0)
+        await sleep(5)
 
         // Start rotation
         log("starting rotation:", steps, "steps", direction)
